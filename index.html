@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Oussama Nyqech — backend developer and digital development student in Morocco." />
+    <title>Oussama Nyqech | Backend Developer</title>
+    <link rel="stylesheet" href="index.css" />
+    <script defer src="index.js"></script>
+  </head>
+  <body>
+
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="github" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.11.67-3.77-1.32-3.77-1.32-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.68.08-.68 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.48-.28-5.08-1.24-5.08-5.54 0-1.22.44-2.22 1.15-3.01-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.08 1.15a10.73 10.73 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.54.23 2.68.11 2.96.71.79 1.15 1.79 1.15 3.01 0 4.31-2.61 5.25-5.1 5.53.4.35.76 1.03.76 2.07v3.09c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z" />
+      </symbol>
+      <symbol id="linkedin" viewBox="0 0 24 24">
+        <rect x="2" y="2" width="20" height="20" rx="3" fill="currentColor" />
+        <path
+          fill="white"
+          d="M5.5 9h3v10h-3zM7 4.7a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4M10.5 9h2.9v1.4c.6-1.1 1.6-1.7 3-1.7 2.9 0 3.5 1.9 3.5 4.4V19h-3v-5.2c0-1.3-.2-2.4-1.7-2.4-1.6 0-1.8 1.2-1.8 2.4V19h-3z" />
+      </symbol>
+      <symbol id="mail" viewBox="0 0 24 24">
+        <rect
+          x="3"
+          y="5"
+          width="18"
+          height="14"
+          rx="2"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7" />
+        <path
+          d="m3 7 9 6 9-6"
+          stroke="currentColor"
+          stroke-width="1.7"
+          fill="none" />
+      </symbol>
+      <symbol id="js" viewBox="0 0 64 64">
+        <rect x="6" y="6" width="52" height="52" rx="4" fill="#F7DF1E" />
+        <text
+          x="32"
+          y="49"
+          font-size="25"
+          font-family="Arial,sans-serif"
+          font-weight="bold"
+          fill="#252525"
+          text-anchor="middle">
+          JS
+        </text>
+      </symbol>
+      <symbol id="node" viewBox="0 0 64 64">
+        <path
+          d="M32 4 56 18v28L32 60 8 46V18Z"
+          fill="none"
+          stroke="#43853D"
+          stroke-width="5"
+          stroke-linejoin="round" />
+        <text
+          x="32"
+          y="41"
+          font-family="Arial,sans-serif"
+          font-size="24"
+          font-weight="bold"
+          fill="#43853D"
+          text-anchor="middle">
+          JS
+        </text>
+      </symbol>
+      <symbol id="express" viewBox="0 0 64 64">
+        <text
+          x="32"
+          y="44"
+          font-family="Arial,sans-serif"
+          font-size="38"
+          letter-spacing="-4"
+          font-weight="normal"
+          fill="#252525"
+          text-anchor="middle">
+          ex
+        </text>
+      </symbol>
+      <symbol id="mongo" viewBox="0 0 64 64">
+        <path
+          d="M32 3c5 12 20 21 17 36-2 11-11 16-16 17C14 49 13 31 20 20c5-8 10-12 12-17Z"
+          fill="#17894e" />
+        <path
+          d="M32 7v54"
+          stroke="#135f3b"
+          stroke-width="2"
+          stroke-linecap="round" />
+        <path
+          d="M32 14c1 15 4 29 1 42"
+          stroke="#80b885"
+          stroke-width="1.5"
+          fill="none" />
+      </symbol>
+      <symbol id="git" viewBox="0 0 64 64">
+        <rect
+          x="12"
+          y="12"
+          width="40"
+          height="40"
+          rx="5"
+          fill="#F05133"
+          transform="rotate(45 32 32)" />
+        <path
+          d="m19 19 27 27M32 31v15"
+          stroke="white"
+          stroke-width="4"
+          fill="none" />
+        <g fill="white">
+          <circle cx="19" cy="19" r="4" />
+          <circle cx="32" cy="32" r="4" />
+          <circle cx="46" cy="46" r="4" />
+          <circle cx="32" cy="46" r="4" />
+        </g>
+      </symbol>
+      <symbol id="html" viewBox="0 0 64 64">
+        <path d="M9 5h46l-4 48-19 6-19-6Z" fill="#E44D26" />
+        <path d="M32 10h18l-4 39-14 5Z" fill="#F16529" />
+        <path
+          d="M19 17h27l-1 6H26l1 6h17l-2 17-10 3-10-3-1-9h7l.5 4 3.5 1 4-1 1-6H20Z"
+          fill="white" />
+      </symbol>
+      <symbol id="css" viewBox="0 0 64 64">
+        <path d="M9 5h46l-4 48-19 6-19-6Z" fill="#1572B6" />
+        <path d="M32 10h18l-4 39-14 5Z" fill="#33A9DC" />
+        <path
+          d="M20 17h26l-1 6-15 6h14l-2 17-10 3-11-3-1-9h7l.5 4 4.5 1 4-1 1-6H21l-1-6 15-6H20Z"
+          fill="white" />
+      </symbol>
+      <symbol id="linux" viewBox="0 0 64 64">
+        <ellipse cx="32" cy="35" rx="18" ry="25" fill="#25292c" />
+        <ellipse cx="32" cy="40" rx="13" ry="17" fill="#fff" />
+        <ellipse cx="26" cy="18" rx="5" ry="7" fill="#fff" />
+        <ellipse cx="38" cy="18" rx="5" ry="7" fill="#fff" />
+        <circle cx="27" cy="19" r="2" fill="#25292c" />
+        <circle cx="37" cy="19" r="2" fill="#25292c" />
+        <path d="m23 25 9-5 9 5-9 5Z" fill="#F4AE32" />
+        <ellipse
+          cx="19"
+          cy="54"
+          rx="12"
+          ry="5"
+          fill="#F4AE32"
+          transform="rotate(-10 19 54)" />
+        <ellipse
+          cx="45"
+          cy="54"
+          rx="12"
+          ry="5"
+          fill="#F4AE32"
+          transform="rotate(10 45 54)" />
+      </symbol>
+      <symbol id="terminal" viewBox="0 0 64 64">
+        <rect x="6" y="10" width="52" height="44" rx="6" fill="#243449" />
+        <path
+          d="m16 24 9 8-9 8m15 0h15"
+          fill="none"
+          stroke="white"
+          stroke-width="3.5"
+          stroke-linecap="round"
+          stroke-linejoin="round" />
+      </symbol>
+      <symbol id="postman" viewBox="0 0 64 64">
+        <circle cx="32" cy="32" r="27" fill="#FF6C37" />
+        <path
+          d="m19 43 6-15 18-17 9 9-18 18-15 5Zm6-15 9 10m4-22 10 9M19 43l-4 6 10-4"
+          fill="none"
+          stroke="white"
+          stroke-width="3.5"
+          stroke-linejoin="round" />
+      </symbol>
+    </svg>
+
+    <header class="header">
+      <div class="nav-wrap">
+        <a class="brand" href="#home"
+          ><span class="brand-mark">ON</span> Oussama<span class="brand-dot"
+            >.</span
+          ></a
+        >
+        <button
+          class="menu"
+          type="button"
+          aria-label="Open navigation"
+          aria-controls="navigation"
+          aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="navigation" class="nav" aria-label="Main navigation">
+          <a href="#home" class="active">Home</a><a href="#skills">Skills</a
+          ><a href="#about">About</a><a href="#projects">Projects</a
+          ><a href="#contact" class="nav-contact">Get in touch</a>
+        </nav>
+      </div>
+    </header>
+    
+    <main>
+      <section id="home" class="hero container">
+        <div class="hero-content">
+          <p class="intro">
+            <span class="short-line"></span> Hi, I'm Oussama Nyqech
+          </p>
+          <h1>
+            Backend developer.<br /><span
+              >Built on strong<br class="desktop-break" />
+              foundations.</span
+            >
+          </h1>
+          <p class="hero-copy">
+            I build backend applications with Node.js, Express and MongoDB —
+            focusing on clean architecture, reliable APIs and understanding how
+            systems work.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="button primary">View my projects</a
+            ><a href="#about" class="button secondary">About me</a>
+          </div>
+          <div class="socials" aria-label="Social links">
+            <a data-social="github" href="#contact" aria-label="GitHub"
+              ><svg><use href="#github" /></svg
+            ></a>
+            <a data-social="linkedin" href="#contact" aria-label="LinkedIn"
+              ><svg><use href="#linkedin" /></svg
+            ></a>
+            <a data-social="email" href="#contact" aria-label="Email"
+              ><svg><use href="#mail" /></svg
+            ></a>
+            <span class="social-separator"></span><span>Salé, Morocco</span>
+          </div>
+        </div>
+        <div class="profile-area">
+          <div class="portrait-stage">
+            <div class="portrait-orbit" aria-hidden="true"></div>
+            <div class="portrait-orbit inner-orbit" aria-hidden="true"></div>
+            <div class="portrait">
+              <img
+                src="assets/profile.png"
+                alt="Portrait of Oussama Nyqech"
+                width="1254"
+                height="1254" />
+            </div>
+          </div>
+          <div class="portrait-caption">
+            <span>Oussama Nyqech</span
+            ><small>Digital Development Student</small>
+          </div>
+        </div>
+      </section>
+      <section id="skills" class="skills-section">
+        <div class="container skills-heading">
+          <h2>Technical skills</h2>
+          <button
+            class="pause"
+            type="button"
+            aria-pressed="false"
+            aria-label="Pause skill animation">
+            <span class="pause-icon">Ⅱ</span
+            ><span class="pause-text">Pause</span>
+          </button>
+        </div>
+        <div
+          class="marquee"
+          aria-label="Technologies: JavaScript, Node.js, Express, MongoDB, Git, GitHub, HTML, CSS, Linux, terminal and Postman">
+          <div class="marquee-track">
+            <div class="skill-group">
+              <figure class="skill" title="JavaScript">
+                <svg role="img" aria-label="JavaScript"><use href="#js" /></svg>
+              </figure>
+              <figure class="skill" title="Node.js">
+                <svg role="img" aria-label="Node.js"><use href="#node" /></svg>
+              </figure>
+              <figure class="skill" title="Express.js">
+                <svg role="img" aria-label="Express.js">
+                  <use href="#express" />
+                </svg>
+              </figure>
+              <figure class="skill" title="MongoDB">
+                <svg role="img" aria-label="MongoDB"><use href="#mongo" /></svg>
+              </figure>
+              <figure class="skill" title="Git">
+                <svg role="img" aria-label="Git"><use href="#git" /></svg>
+              </figure>
+              <figure class="skill" title="GitHub">
+                <svg role="img" aria-label="GitHub"><use href="#github" /></svg>
+              </figure>
+              <figure class="skill" title="HTML">
+                <svg role="img" aria-label="HTML"><use href="#html" /></svg>
+              </figure>
+              <figure class="skill" title="CSS">
+                <svg role="img" aria-label="CSS"><use href="#css" /></svg>
+              </figure>
+              <figure class="skill" title="Linux">
+                <svg role="img" aria-label="Linux"><use href="#linux" /></svg>
+              </figure>
+              <figure class="skill" title="Terminal">
+                <svg role="img" aria-label="Terminal">
+                  <use href="#terminal" />
+                </svg>
+              </figure>
+              <figure class="skill" title="Postman">
+                <svg role="img" aria-label="Postman">
+                  <use href="#postman" />
+                </svg>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="container section about" id="about">
+        <div class="section-label">
+          <span class="short-line"></span> About me
+        </div>
+        <div class="about-grid">
+          <h2>Always learning.<br />Always building.</h2>
+          <div>
+            <p>
+              I'm a Digital Development student at OFPPT in Rabat, working
+              toward a career in backend engineering. I enjoy turning complex
+              problems into structured, maintainable code.
+            </p>
+            <p>
+              My learning journey combines practical development with computer
+              science, networking, operating systems and JavaScript
+              fundamentals.
+            </p>
+            <div class="education">
+              <span class="edu-symbol">ED</span>
+              <div>
+                <strong>OFPPT — ISTA Yaacoub El Mansour</strong
+                ><small>Digital Development · Technicien Spécialisé</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="project-section" id="projects">
+        <div class="container section">
+          <div class="section-label">
+            <span class="short-line"></span> My work
+          </div>
+          <div class="section-title">
+            <h2>Selected projects.</h2>
+            <p>Backend APIs and frontend applications.</p>
+          </div>
+          <div class="projects">
+            <article class="project">
+              <div class="project-visual team">
+                <div class="code-window">
+                  <div class="window-bar">
+                    <span></span><span></span><span></span
+                    ><b>TeamFlow · API examples</b>
+                  </div>
+                  <div class="code-body">
+                    <p><em>GET</em> /api/projects</p>
+                    <p><em>POST</em> /api/tasks</p>
+                    <p><em>PATCH</em> /api/tasks/:id</p>
+                    <p><i>{ "status": "success" }</i></p>
+                  </div>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-type">Backend</span>
+                <h3>TeamFlow API</h3>
+                <p>
+                  A task-management backend exploring role-based access,
+                  authentication and layered architecture.
+                </p>
+                <div class="tags">
+                  <span>Node.js</span><span>Express</span><span>MongoDB</span>
+                </div>
+                <div class="project-actions">
+                  <a
+                    class="project-link"
+                    href="https://github.com/D3V5K/TeamFlow-API"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    ><svg aria-hidden="true"><use href="#github" /></svg> View
+                    on GitHub</a
+                  ><button class="text-button" data-project="team">
+                    Project details
+                  </button>
+                </div>
+              </div>
+              <div class="project-details" id="team-details" hidden>
+                <strong>Backend focus</strong>
+                <p>
+                  Authentication, task management and separation of routes,
+                  controllers, services and repositories.
+                </p>
+              </div>
+            </article>
+            <article class="project">
+              <div class="project-visual shop">
+                <div class="code-window">
+                  <div class="window-bar">
+                    <span></span><span></span><span></span
+                    ><b>ShopFlow · API examples</b>
+                  </div>
+                  <div class="code-body">
+                    <p><em>GET</em> /api/products</p>
+                    <p><em>POST</em> /api/orders</p>
+                    <p><em>GET</em> /api/categories</p>
+                    <p><i>{ "data": [...] }</i></p>
+                  </div>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-type">Backend</span>
+                <h3>ShopFlow API</h3>
+                <p>
+                  An e-commerce backend focused on product management,
+                  categories, orders and customer/admin roles.
+                </p>
+                <div class="tags">
+                  <span>REST API</span><span>Express</span><span>MongoDB</span>
+                </div>
+                <div class="project-actions">
+                  <a
+                    class="project-link"
+                    href="https://github.com/D3V5K/shopflow-api"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    ><svg aria-hidden="true"><use href="#github" /></svg> View
+                    on GitHub</a
+                  ><button class="text-button" data-project="shop">
+                    Project details
+                  </button>
+                </div>
+              </div>
+              <div class="project-details" id="shop-details" hidden>
+                <strong>Backend focus</strong>
+                <p>
+                  Product and category data models, validation, role-based
+                  authorization and reusable repository logic.
+                </p>
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project-visual center-project">
+                <div
+                  class="interface-preview center-preview"
+                  aria-hidden="true">
+                  <div class="preview-top">
+                    <span></span><span></span><span></span
+                    ><b>Center Management</b>
+                  </div>
+                  <div class="dash-layout">
+                    <div class="dash-sidebar"><i></i><i></i><i></i><i></i></div>
+                    <div class="dash-main">
+                      <div class="dash-heading"></div>
+                      <div class="dash-stats">
+                        <span></span><span></span><span></span>
+                      </div>
+                      <div class="dash-table">
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-type">Frontend</span>
+                <h3>Center Management</h3>
+                <p>
+                  A frontend application for center management, with a live
+                  deployed version to explore.
+                </p>
+                <div class="tags">
+                  <span>Web application</span><span>Management interface</span>
+                </div>
+                <div class="project-actions">
+                  <a
+                    class="project-link"
+                    href="https://center-management-mu.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    ><svg viewBox="0 0 24 24" aria-hidden="true">
+                      <rect
+                        x="3"
+                        y="4"
+                        width="18"
+                        height="16"
+                        rx="2"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        fill="none" />
+                      <path
+                        d="M3 9h18"
+                        stroke="currentColor"
+                        stroke-width="1.7" />
+                    </svg>
+                    View live site</a
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="project">
+              <div class="project-visual cards-project">
+                <div class="interface-preview cards-preview" aria-hidden="true">
+                  <div class="preview-top">
+                    <span></span><span></span><span></span
+                    ><b>Card Clash · Frontend</b>
+                  </div>
+                  <div class="abstract-cards">
+                    <div class="abstract-card">
+                      <span class="abstract-shape triangle"></span><i></i
+                      ><i></i>
+                    </div>
+                    <div class="abstract-card">
+                      <span class="abstract-shape diamond"></span><i></i><i></i>
+                    </div>
+                    <div class="abstract-card">
+                      <span class="abstract-shape circle"></span><i></i><i></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-type">Frontend</span>
+                <h3>Card Clash Royale</h3>
+                <p>
+                  A card-focused frontend project showcasing a creative approach
+                  to interface design.
+                </p>
+                <div class="tags">
+                  <span>Frontend</span><span>Card interface</span>
+                </div>
+                <div class="project-actions">
+                  <a
+                    class="project-link"
+                    href="https://github.com/D3V5K/Card-clash-royale"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    ><svg aria-hidden="true"><use href="#github" /></svg> View
+                    on GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="container section contact">
+        <div>
+          <div class="section-label">
+            <span class="short-line"></span> Contact
+          </div>
+          <h2>Let's connect.</h2>
+          <p>
+            I'm interested in backend development opportunities, internships and
+            learning from other developers.
+          </p>
+        </div>
+        <div class="contact-links">
+          <a data-social="github" href="#contact"
+            ><svg><use href="#github" /></svg> GitHub <span>Profile</span></a
+          ><a data-social="linkedin" href="#contact"
+            ><svg><use href="#linkedin" /></svg> LinkedIn
+            <span>Profile</span></a
+          ><a data-social="email" href="#contact"
+            ><svg><use href="#mail" /></svg> Email <span>Message</span></a
+          >
+          <p id="contact-note" role="status" hidden></p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container footer-content">
+        <span>© <span id="year">2026</span> Oussama Nyqech</span
+        ><a href="#home">Back to top</a>
+      </div>
+    </footer>
+  </body>
+</html>
